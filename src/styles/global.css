@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Masonry columns by screen size */
+.photo-grid {
+  columns: 3 280px;
+  column-gap: 16px;
+  padding: 40px 48px 80px;
+}
+
+@media (max-width: 768px) {
+  .photo-grid {
+    columns: 2 150px;
+    column-gap: 10px;
+    padding: 24px 16px 60px;
+  }
+
+  .site-header {
+    padding: 32px 20px 20px !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 16px !important;
+  }
+
+  .year-nav {
+    padding: 0 20px !important;
+  }
+
+  .month-bar {
+    padding: 14px 20px !important;
+  }
+
+  .upload-body {
+    padding: 24px 20px !important;
+    flex-direction: column !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .photo-grid {
+    columns: 1;
+  }
+}

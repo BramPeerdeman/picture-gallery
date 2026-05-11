@@ -5,7 +5,8 @@ export interface Photo {
   day: number
   caption: string | null
   image_url: string
-  created_at: string
+  created_at: string | null
+  signed_url?: string | null
 }
 
 export type Role = 'admin' | 'viewer'
