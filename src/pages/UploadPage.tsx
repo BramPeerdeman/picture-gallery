@@ -196,7 +196,7 @@ export default function UploadPage() {
               onChange={e => setYear(Number(e.target.value))}
               style={inputStyle}
             >
-              {[2022, 2023, 2024, 2025].map(y => (
+              {[2023, 2024, 2025, 2026].map(y => (
                 <option key={y} value={y} style={{ background: '#161412' }}>{y}</option>
               ))}
             </select>
